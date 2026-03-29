@@ -174,8 +174,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/sciki
 
 ### 📊 Estatísticas
 
-### 📊 Estatísticas
-
 <img
     align="left"
     alt="GitHub Stats"

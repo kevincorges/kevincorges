@@ -174,23 +174,23 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/sciki
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=kevincorges&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+### 📊 Estatísticas
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevincorges&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+<img
+    align="left"
+    alt="GitHub Stats"
+    heigth="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api?kevincorges=anuraghazra&show_icons=true&theme=radical&include_all_commits=true&locale=pt-br"
+/>
 
-</p>
+<img
+    align="left"
+    alt="GitHub Stats"
+    heigth="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevincorges&thme=radical&layout=compact&custom_title=Tecnologias&lans_count=9"
+/>
 
 
           
